@@ -1,0 +1,49 @@
+
+
+.home {
+  background-color: #1abc9c;
+  min-height: calc(100vh - 40px); 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  width: 100%;
+}
+
+.home-img {
+  width: 250px;       
+  display: block;
+  margin-bottom: 25px;
+  margin-top: 150px;
+}
+
+.home h1 {
+  font-size:40px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.line {
+  width: 150px;
+  height: 5px;
+  background-color: white;
+}
+
+.divider i {
+  margin: 0 5px;
+}
+.home p{
+    font-size: 15px;
+    padding-bottom: 15px;
+}
